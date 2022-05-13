@@ -1,5 +1,10 @@
 These are G-Sync modules out of many Dell/Alienware/etc G-Sync monitors.
 
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/small_gsync/overall.jpg|alt=overall|width=400px]]
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/small_gsync/top.jpg|alt=top|width=400px]]
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/small_gsync/bottom.jpg|alt=bottom|width=400px]]
+
+
 Features:
 * Arria V 5AGXMA3D4F31I3N
   * 9x 6-Gbps Transceivers, 1 PCIe and 2 mem ctrls, 156K LEs, 896 pins, Industrial (TJ = -40° C to 100° C), Fastest Fabric Speed grade!
