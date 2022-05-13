@@ -14,10 +14,10 @@ Features:
   * TODO: Figure out use!
 * Connectors:
   * DDR3 SODIMM Connector: 5V input, 25x 2.5V GPIO, 2 open-collector GPIO?, 3 MSP430 GPIO?, 49 LVDS pairs (mostly TX, some CLKin/CLKout)
-  * J501: Unpopulated FPC on bottom of board, FPGA GPIO
-  * J502: Upper pin-header, MSP430/Power Stuff
-  * J503: Lower pin-header, FPGA JTAG
-  * "J1": Above S1 on top of board. On development boards this had a header and the switch populated. Later boards just have TPs on the bottom.
+  * J501: 4 FPGA GPIO (3 have pulldowns), Unpopulated FPC on bottom of board
+  * J502: MSP430/Power Stuff, Upper pin-header
+  * J503: FPGA JTAG, Lower pin-header
+  * "J1": 8 FPGA GPIO, Above S1 on top of board. On dev boards a header & switch are populated. Later boards just have TPs on the bottom.
 
 Known Part Numbers:
 * 900-12324-0020-000
