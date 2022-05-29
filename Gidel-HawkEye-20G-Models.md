@@ -1,6 +1,7 @@
 Gidel makes many FPGA boards which have occasionally popped up on eBay cheap considering the hardware!
 Gidel seems to supply software to generate hdl and appears to not document actual board pinouts beyond some boards having a "pinout" in the sense of the names available in that software, but not the actual FPGA pin names.
 
+Commonly known by: HawkEye-20G-16, HawkEye-20G-48
 There are a few models, -16 (160k LE), -48 (480k LE), with and without the 20G (we specify it here to differentiate between this and the 40G model).
 
 [[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/gidel_hawkeye_20/front.jpg|alt=front|width=600px]]
