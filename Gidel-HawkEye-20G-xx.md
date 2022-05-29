@@ -3,7 +3,10 @@ Gidel seems to supply software to generate hdl and appears to not document actua
 
 There are a few models, -16 (160k LE), -48 (480k LE), with and without the 20G (we specify it here to differentiate between this and the 40G model).
 
-TODO: Photos
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/gidel_hawkeye_20/front.jpg|alt=front|width=600px]]
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/gidel_hawkeye_20/back.jpg|alt=back|width=600px]]
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/gidel_hawkeye_20/front_bare.jpg|alt=front_bare|width=600px]]
+[[https://github.com/connorwk/Recycled-FPGAs/blob/main/photos/gidel_hawkeye_20/back_bare.jpg|alt=back_bare|width=600px]]
 
 Features:
 * Arria 10 10AX0xxE4F29E3SG
