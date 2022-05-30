@@ -16,7 +16,7 @@ Features:
   * Config Flash (U3 next to JTAG Connector): [MT25QU256ABA8E12-0AAT](https://www.micron.com/products/nor-flash/serial-nor-flash/part-catalog/mt25qu256aba8e12-0aat)
   * Clocks: (All appear to be [Abracon Ultra Miniature Pure Silicon™ Clock Oscillator](https://www.mouser.com/new/abracon/abraconoscillator/)
     * U5: 25Mhz into U7: Si5338 Pin: TODO
-    * U40: 125Mhz Pin: TODO
+    * U40: 125Mhz 1.8V VDD Pin: AA16
     * U2: NO-POP Pin: TODO
     * PCIe ref clock in Pin: TODO
   * 2x [MT40A256M16GE-083E:B](https://www.micron.com/products/dram/ddr4-sdram/part-catalog/mt40a256m16ge-083e-aut)
