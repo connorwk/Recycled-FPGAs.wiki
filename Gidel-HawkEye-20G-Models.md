@@ -35,7 +35,9 @@ Features:
     * J2: NO-POP Config Flash QSPI Access? TODO: Confirm this!
   * Other IO possibilities:
     * NO-POP:
-      * Micro SD Card stuff?: SW1, JP1, U8, J3 (Micro SD Socket)
+      * Micro SD Card/BootSel/Other: SW1, JP1, U8, J3 (Micro SD Socket)
+        * This is for the HPC available on Arria 10 GS variants. These should be populated on those models!
+        * Unfortunately not otherwise available as GPIO.
       * U39: Possible other programming flash location?
     * R11...R94?
       * Partially populated with resistors pulling the lines to rails. Either these are used for something on the board already or they were possibly a way for Gidel to detect board options with readable programming resistors??
